@@ -1,5 +1,5 @@
-This is the version-1
+This is the version-2
 
 a = int(input("Enter a number:")
-if a%2==0:
+if a%2!=0:
     print("The number is odd",a)
